@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSFaceIDUsageDescription</key>
+    <string>Unlock your password manager quickly and securely</string>
+    <key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+            <key>CFBundleURLTypes</key>
+                <array>
+                    <dict>
+                        <key>CFBundleTypeRole</key>
+                        <string>Editor</string>
+                        <key>CFBundleURLName</key>
+                        <string>com.myronlicht.PasswordManager</string>
+                        <key>CFBundleURLSchemes</key>
+                        <array>
+                            <string>passwordmanager</string>
+                        </array>
+                    </dict>
+                </array>
+                <key>com.apple.developer.associated-domains</key>
+                <array>
+                    <string>applinks:icloud-sharing.apple.com</string>
+                </array><key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>com.fmpublishing.FamiyPasswors</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>FamilyPasswords</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
