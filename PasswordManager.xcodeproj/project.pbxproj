@@ -73,7 +73,7 @@
 				A50000010000000000000005 /* Views */,
 				A20000010000000000000012 /* Assets.xcassets */,
 			);
-			path = PasswordManager;
+			path = ".";
 			sourceTree = "<group>";
 		};
 		A50000010000000000000003 /* Models */ = {
@@ -324,11 +324,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = PasswordManager/PasswordManager.entitlements;
+				CODE_SIGN_ENTITLEMENTS = PasswordManager.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 8;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = PasswordManager/Info.plist;
+				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Password Manager";
 				INFOPLIST_KEY_NSFaceIDUsageDescription = "Authenticate with Face ID to access your saved passwords.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -354,11 +354,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = PasswordManager/PasswordManager.entitlements;
+				CODE_SIGN_ENTITLEMENTS = PasswordManager.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 8;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = PasswordManager/Info.plist;
+				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Password Manager";
 				INFOPLIST_KEY_NSFaceIDUsageDescription = "Authenticate with Face ID to access your saved passwords.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
